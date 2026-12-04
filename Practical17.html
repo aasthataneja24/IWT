@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform, Transition and Animation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        /* CSS Transform and Transition */
+        .card {
+            width: 200px;
+            padding: 20px;
+            margin: 40px auto;
+            background-color: white;
+            border: 2px solid navy;
+            transition: transform 0.5s, background-color 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(3deg);
+            background-color: lightblue;
+        }
+
+        /* Button Transition */
+        button {
+            padding: 12px 25px;
+            background-color: steelblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.5s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        /* Keyframe Animation */
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform, Transition and Animation</h1>
+
+    <div class="card">
+        <h2>Product Card</h2>
+        <p>Hover over this card to see the effect.</p>
+    </div>
+
+    <button type="button">Hover Me</button>
+
+    <h2>CSS Animation</h2>
+    <div class="animated-box"></div>
+
+</body>
+</html>

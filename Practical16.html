@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+
+        /* Pseudo-class: Hover */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        /* Pseudo-class: Focus */
+        input:focus {
+            border: 2px solid green;
+            outline: none;
+        }
+
+        /* Pseudo-class: First Child */
+        li:first-child {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element: Before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element: After */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: steelblue;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <h2>About CSS</h2>
+    <p>CSS is used to style and design web pages.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Coding</li>
+        <li>Reading</li>
+        <li>Music</li>
+    </ul>
+
+    <h2>Contact Form</h2>
+
+    <label>Enter Your Name:</label>
+    <input type="text" placeholder="Your name">
+
+    <br><br>
+
+    <button type="button">Submit</button>
+
+</body>
+</html>

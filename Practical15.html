@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh 2vw;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 2vh;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            flex: 1 1 250px;
+            border: 1px solid #ccc;
+        }
+
+        .news h2 {
+            color: darkblue;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        /* Media Query for Small Screens */
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .container {
+                width: 95%;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Source for Latest Updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+    </nav>
+
+    <main class="container" id="home">
+
+        <section class="news" id="national">
+            <h2>National News</h2>
+            <p>Stay updated with important national events and news.</p>
+        </section>
+
+        <section class="news" id="technology">
+            <h2>Technology News</h2>
+            <p>Discover the latest developments in technology.</p>
+        </section>
+
+        <section class="news" id="sports">
+            <h2>Sports News</h2>
+            <p>Read about sports events, matches and achievements.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+</html>
